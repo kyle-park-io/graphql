@@ -1,1 +1,5 @@
 # graphql
+
+## License
+
+[MIT](LICENSE)
